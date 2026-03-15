@@ -57,10 +57,6 @@ Download from: https://vaers.hhs.gov/data/datasets.html
 
 Place CSV files in the `data/` folder.
 
-## Screenshots
-
-*Add screenshots here*
-
 ## License
 
 MIT
