@@ -1,0 +1,106 @@
+# ========================================
+# ADEGuard - Git Ignore
+# ========================================
+
+# -----------------
+# Python
+# -----------------
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+build/
+develop-eggs/
+dist/
+downloads/
+eggs/
+.eggs/
+lib/
+lib64/
+parts/
+sdist/
+var/
+wheels/
+*.egg-info/
+.installed.cfg
+*.egg
+
+# -----------------
+# Virtual Environments
+# -----------------
+venv/
+env/
+.venv/
+.env
+
+# -----------------
+# IDE
+# -----------------
+.idea/
+.vscode/
+*.swp
+*.swo
+*~
+
+# -----------------
+# Jupyter Notebooks
+# -----------------
+.ipynb_checkpoints/
+*.ipynb_checkpoints
+
+# -----------------
+# Data Files (large)
+# -----------------
+data/*.csv
+data/*.parquet
+data/*.db
+*.faiss
+*.pkl
+*.joblib
+
+# -----------------
+# Model Files (large)
+# -----------------
+*.onnx
+*.pt
+*.pth
+*.bin
+models/
+
+# -----------------
+# Logs
+# -----------------
+logs/
+*.log
+
+# -----------------
+# OS
+# -----------------
+.DS_Store
+Thumbs.db
+
+# -----------------
+# Node (Frontend)
+# -----------------
+node_modules/
+frontend/node_modules/
+frontend/dist/
+frontend/build/
+.next/
+
+# -----------------
+# Environment Variables
+# -----------------
+.env
+.env.local
+.env.*.local
+backend/.env
+
+# -----------------
+# Misc
+# -----------------
+*.bak
+*.tmp
+*.cache
+.cache/
